@@ -15,7 +15,7 @@
 - **📌 Циклы**  
   📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/cycles)
 - **📌 Массивы**  
-  📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/arayes)
+  📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/arrayes)
 ---
 
 ### 🛜 Компьютерные сети
