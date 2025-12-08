@@ -24,15 +24,12 @@ Console.WriteLine(person);
 ## Вопрос 3
 
 #### Какие из следующих вариантов представляют корректное определение переменных:
-
-1 string person = "Tom";
-
-2 person = "Tom";
-
-3 string person;
-
-4 string "Tom";
-
+```
+1 - string person = "Tom";
+2 - person = "Tom";
+3 - string person;
+4 - string "Tom";
+```
 #### Ответ 1, 3
 
 ## Вопрос 4
@@ -162,12 +159,12 @@ L/l — для float, U/u — для decimal
 ## Вопрос 1
 
 #### Как вывести на консоль значения нескольких переменных в одной строке с помощью интерполяции?
-
-Console.WriteLine("{name} {age} {height}");
-Console.WriteLine("Имя: " name " Возраст: " age " Рост: " height "м");
-Console.WriteLine("Имя: {name} Возраст: {age} Рост: {height}м");
-Console.Write(name, age, height);
-
+```
+1 - Console.WriteLine("{name} {age} {height}");
+2 - Console.WriteLine("Имя: " name " Возраст: " age " Рост: " height "м");
+3 - Console.WriteLine("Имя: {name} Возраст: {age} Рост: {height}м");
+4 - Console.Write(name, age, height);
+```
 #### Ответ: никак, если бы в 3 варианте был $, то он подошел бы
 
 ## Вопрос 2
@@ -302,4 +299,5 @@ class calc
         }
     }
 }
+
 ```
