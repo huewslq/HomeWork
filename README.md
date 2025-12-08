@@ -11,7 +11,7 @@
   📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/novela.cs)  
 
 - **📌 Калькулятор**  
-  📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/calculator.cs)
+  📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/calculator)
 
 ---
 
