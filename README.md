@@ -12,7 +12,8 @@
 
 - **📌 Переменные**  
   📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/calculator)
-
+- **📌 Циклы**  
+  📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/cycles)
 ---
 
 ### 🛜 Компьютерные сети
