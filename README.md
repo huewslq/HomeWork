@@ -10,7 +10,7 @@
 - **📌 Новела**  
   📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/novela.cs)  
 
-- **📌 Калькулятор**  
+- **📌 Переменные**  
   📁 [Перейти к заданию](https://github.com/huewslq/HomeWork/blob/main/Алгоритмизации%20и%20программирование/calculator)
 
 ---
